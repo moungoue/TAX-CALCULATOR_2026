@@ -1,0 +1,1 @@
+Attention : tous les components dans 'ui' doivent etre telechargé via Shadcn/UI.
